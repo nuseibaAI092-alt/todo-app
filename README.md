@@ -2,7 +2,7 @@
 
 A modern, fully functional To-Do List application built from scratch. This project focuses on DOM manipulation, state management, and data persistence.
 
-**Live Demo:** [LIVE_LINK_HERE]
+**Live Demo:** [(https://nuseibaai092-alt.github.io/todo-app/)]
 
 ## ✨ Features
 
